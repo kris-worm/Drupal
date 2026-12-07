@@ -1,0 +1,6 @@
+name: WeChat Mini Program
+type: module
+description: 'Phase 2 — WeChat login (code2session), user binding, and API tokens. Blocked until AppID is registered.'
+package: Custom
+core_version_requirement: ^11
+lifecycle: experimental
