@@ -1,0 +1,35 @@
+<?php
+
+/**
+ * @file
+ * Copy to settings.local.php and adjust locally (file is gitignored).
+ *
+ * Include from settings.php:
+ *   if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {
+ *     include $app_root . '/' . $site_path . '/settings.local.php';
+ *   }
+ */
+
+// Database (docker-compose example).
+// $databases['default']['default'] = [
+//   'database' => getenv('DRUPAL_DB_NAME') ?: 'drupal',
+//   'username' => getenv('DRUPAL_DB_USER') ?: 'drupal',
+//   'password' => getenv('DRUPAL_DB_PASSWORD') ?: 'drupal',
+//   'host' => getenv('DRUPAL_DB_HOST') ?: 'db',
+//   'port' => getenv('DRUPAL_DB_PORT') ?: '3306',
+//   'driver' => 'mysql',
+//   'prefix' => '',
+//   'collation' => 'utf8mb4_general_ci',
+// ];
+
+// WeChat (Phase 2 — placeholders only).
+$settings['wechat_miniprogram'] = [
+  'app_id' => getenv('WECHAT_APP_ID') ?: '',
+  'app_secret' => getenv('WECHAT_APP_SECRET') ?: '',
+];
+
+// JWT signing (Phase 2).
+// $settings['wechat_miniprogram']['jwt_secret'] = getenv('WECHAT_JWT_SECRET') ?: '';
+
+// Config sync (optional).
+// $settings['config_sync_directory'] = '../config/sync';
